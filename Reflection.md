@@ -1,3 +1,2 @@
-# Reflection
+Work in progress in the experimental `mirror` branch.
 
-Work in progress.

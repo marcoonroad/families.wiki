@@ -1,9 +1,12 @@
-# API Reference
-
-* families.prototype (structure) → object
-* families.clone (structure) → object
-* families.clone (prototype, structure) → object
-* families.resembles (object1, object2) → boolean
-* families.represents (object1, object2) → boolean
-* families.reflect (object) → mirror
+* families.prototype (structure) → prototype
+* families.clone (nil, structure) → clone
+* families.clone (prototype, structure) → clone
+* families.pairs (object) → iterator, iterable, nil
 * families.destroy (object) → nil
+
+where:
+
+* type object = prototype + clone
+* type clone < prototype
+* type structure = table
+

@@ -1,11 +1,11 @@
 This section is reserved to discuss planned and implemented optimizations, trade-offs
-and metrics. For benchmarks, see the [page](Benchmarks.md). The implementations follow
+and metrics. For benchmarks, see the [page](Benchmarks). The implementations follow
 as subsections below.
 
 # The Finalizers approach
 
 A deprecated algorithm. This version implements a variant of the clone families algorithm. It also optimizes
-for the cases where garbage collection of parents/prototypes occur. In that cases, it propagates
+for the cases where garbage collection of parents/prototypes occurs. In that cases, it propagates
 the changes for the current state of the prototype being collected. If the clones are outdated
 for some selector, they'll receive that current state from the prototype. Later, the current prototype's
 prototype become the prototype of the current prototype's clones in the following way:
@@ -64,4 +64,3 @@ That approach can be heavily further optimized in the following cases/scenarios:
   weak keys on a "cache"-table emulating such relations.
 
 Such said cases will be only investigated once the Split & Scan algorithm becomes fairly stable.
-

@@ -9,4 +9,3 @@ where:
 * type object = prototype + clone
 * type clone < prototype
 * type structure = table
-
